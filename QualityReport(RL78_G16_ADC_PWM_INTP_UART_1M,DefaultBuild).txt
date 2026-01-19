@@ -1,0 +1,326 @@
+QualityReport
+2026年1月19日 下午 05:53:17
+
+------ Start build(RL78_G16_ADC_PWM_INTP_UART_1M, DefaultBuild) ------
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe main.c -cpu=S2 -use_mda=not_use -o DefaultBuild\main.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_b9cdd6d45ff548689bf0f15e5ba0bca9pvdpwaws.wyv -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe drv\drv_adc.c -cpu=S2 -use_mda=not_use -o DefaultBuild\drv_adc.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_a120e701125341ccb29aa617ef5c1221jp22vdye.esj -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe drv\drv_uart.c -cpu=S2 -use_mda=not_use -o DefaultBuild\drv_uart.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_708761f9ea6545438d98dfe47ae9ff6dtyoqu1gg.xa3 -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe src\smc_gen\general\r_cg_tau_common.c -cpu=S2 -use_mda=not_use -o DefaultBuild\r_cg_tau_common.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_6e6c649e936e40658ffe96ca0cab125fqarsakwp.p0x -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe src\smc_gen\Config_TAU0_2\Config_TAU0_2.c -cpu=S2 -use_mda=not_use -o DefaultBuild\Config_TAU0_2.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_30f4f6c0eb604a2db4010285090483ffrugtfvar.bri -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe src\smc_gen\Config_TAU0_2\Config_TAU0_2_user.c -cpu=S2 -use_mda=not_use -o DefaultBuild\Config_TAU0_2_user.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_22ca4b56d5bf46c5b967749774b9417dz3vwbdor.lk0 -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe drv\drv_pwm_sweep.c -cpu=S2 -use_mda=not_use -o DefaultBuild\drv_pwm_sweep.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_82a3a9f56be54875af9602d33fecd1bdd02sikkp.e3l -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe drv\drv_pwm_output.c -cpu=S2 -use_mda=not_use -o DefaultBuild\drv_pwm_output.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_6f488d7ee19546deb5883023592db09dqg3xzooo.5fl -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe timer_service.c -cpu=S2 -use_mda=not_use -o DefaultBuild\timer_service.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_87003da9909741859870516917bc4517l4wxi3l0.4i2 -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe drv\drv_pulse_input.c -cpu=S2 -use_mda=not_use -o DefaultBuild\drv_pulse_input.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_d33e9f4809804024b8e9952cc76a4d1fmpjydxnb.zig -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe drv\drv_pwm_breath.c -cpu=S2 -use_mda=not_use -o DefaultBuild\drv_pwm_breath.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_cb4c7d97ffc2488d9c0f3c63b4e197ceidjja1t5.bk4 -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\ccrl.exe custom_func.c -cpu=S2 -use_mda=not_use -o DefaultBuild\custom_func.obj "-dev=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF" -g -g_line -Onothing -I src\smc_gen\Config_INTC -I src\smc_gen\Config_UART2 -I src\smc_gen\Config_TAU0_2 -I src\smc_gen\Config_TAU0_0 -I src\smc_gen\Config_ADC -I src\smc_gen\r_bsp\mcu\rl78_g16\register_access\ccrl -I src\smc_gen\r_bsp\mcu\rl78_g16 -I src\smc_gen\r_bsp\board\generic_rl78_g16 -I src\smc_gen\Config_UART0 -I src\smc_gen\Config_TAU0_1 -I src\smc_gen\r_pincfg -I src\smc_gen\r_config -I src\smc_gen\r_bsp\mcu\all -I src\smc_gen\r_bsp -I src\smc_gen\general -I .\ -I drv\ -lang=c99 -far_rom -c -MAKEUD=DefaultBuild -exec_time=C:\Users\averyc\AppData\Local\Temp\CSPlusBuildTool_9ef97f4421284f17afda0969f14951bealbpxoig.izc -msg_lang=english
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.15.01\Bin\rlink.exe -MAKEUD=DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.lk.ud -subcommand=DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.clnk
+W0561017:Paid license of CC-RL V1 is not found, and the evaluation period has expired. Please consider purchasing the product.
+RAMDATA SECTION:  00000301 Byte(s)
+ROMDATA SECTION:  0000023e Byte(s)
+PROGRAM SECTION:  000032cc Byte(s)
+W0561017:Paid license of CC-RL V1 is not found, and the evaluation period has expired. Please consider purchasing the product.
+Renesas Optimizing Linker Completed
+------ Build ended(Error:0, Warning:2)(RL78_G16_ADC_PWM_INTP_UART_1M, DefaultBuild) ------
+
+--- CommandFile 1 ---
+DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.clnk :
+-Input=DefaultBuild\main.obj
+-Input=DefaultBuild\r_cg_systeminit.obj
+-Input=DefaultBuild\r_cg_tau_common.obj
+-Input=DefaultBuild\cstart.obj
+-Input=DefaultBuild\r_bsp_common.obj
+-Input=DefaultBuild\r_bsp_common_ccrl.obj
+-Input=DefaultBuild\Pin.obj
+-Input=DefaultBuild\Config_TAU0_1.obj
+-Input=DefaultBuild\Config_TAU0_1_user.obj
+-Input=DefaultBuild\custom_func.obj
+-Input=DefaultBuild\misc_config.obj
+-Input=DefaultBuild\Config_UART0.obj
+-Input=DefaultBuild\Config_UART0_user.obj
+-Input=DefaultBuild\r_cg_sau_common.obj
+-Input=DefaultBuild\hdwinit.obj
+-Input=DefaultBuild\r_bsp_init.obj
+-Input=DefaultBuild\stkinit.obj
+-Input=DefaultBuild\mcu_clocks.obj
+-Input=DefaultBuild\Config_ADC.obj
+-Input=DefaultBuild\Config_ADC_user.obj
+-Input=DefaultBuild\Config_TAU0_0.obj
+-Input=DefaultBuild\Config_TAU0_0_user.obj
+-Input=DefaultBuild\Config_TAU0_2.obj
+-Input=DefaultBuild\Config_TAU0_2_user.obj
+-Input=DefaultBuild\r_cg_ad_common.obj
+-Input=DefaultBuild\drv_pwm_sweep.obj
+-Input=DefaultBuild\drv_adc.obj
+-Input=DefaultBuild\drv_pwm_output.obj
+-Input=DefaultBuild\drv_pwm_breath.obj
+-Input=DefaultBuild\timer_service.obj
+-Input=DefaultBuild\drv_uart.obj
+-Input=DefaultBuild\Config_UART2.obj
+-Input=DefaultBuild\Config_UART2_user.obj
+-Input=DefaultBuild\Config_INTC.obj
+-Input=DefaultBuild\Config_INTC_user.obj
+-Input=DefaultBuild\drv_pulse_input.obj
+-SECURITY_ID=00000000000000000000
+-DEVICE=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF
+-DEBug
+-NOCOmpress
+-NOOPtimize
+-OUtput=DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.abs
+-OCDBG=85
+-DEBUG_MONITOR
+-USER_OPT_BYTE=EFF7F9
+-LISt=DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.map
+-SHow=ALL
+-AUTO_SECTION_LAYOUT
+-ROm=.data=.dataR
+-ROm=.sdata=.sdataR
+-NOMessage
+-Total_size
+-NOLOgo
+-LIBrary=DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.lib
+-end
+-Input=DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.abs
+-DEVICE=C:\Program Files (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F1216A.DVF
+-OUtput=DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.mot
+-FOrm=Hexadecimal
+-NOMessage
+-exit
+
+
+--- SHA1 hash value of output files ---
+D:\SourceCode\_Avery_Renesas\CS+\RL78_G16_ADC_PWM_INTP_UART_1M\DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.abs: c3cde0ffa5ca0542fd2eca2f7986a2919f285d55
+D:\SourceCode\_Avery_Renesas\CS+\RL78_G16_ADC_PWM_INTP_UART_1M\DefaultBuild\RL78_G16_ADC_PWM_INTP_UART_1M.mot: 83e58afc396bbc24715a562c0a49e570afac77ce
+
+
+--- System Information ---
+*OS Version
+ Microsoft Windows 11 專業版 (-, 10.0.26100, WOW64)
+*Language
+ 中文(台灣)
+*.NET Framework Version
+ Microsoft .NET Framework 4 [.NET 4.8 or later] (533320)
+*WebView2 Version
+ 143.0.3650.139
+
+--- Application Information ---
+*Product Name
+ CS+ for CC
+*Package Version
+ V8.14.00  [02 Jun 2025]
+*Version
+ V9.14.00.04 [25 Apr 2025]
+*Assembly Version
+ 3.12.10.1
+*Sales Area
+ Japan
+*Product License
+ 
+*Execution Place
+ C:\Program Files (x86)\Renesas Electronics\CS+\CC
+*Memory Usage
+ *Private Working Set
+  479 MB
+ *Number of GDI Objects
+  2214
+ *Number of USER Objects
+  1145
+ *Opened Files
+  5 editors, 5 files, 35 KB
+
+--- Build Tool Plug-in Information ---
+RH850 Build tool CC-RH Plug-in
+ *Version
+  V8.14.00.01 [10 Apr 2025]
+ *Assembly Version
+  1.1.10.12
+ *DLL File Name
+  BuildToolCCRH.dll
+RL78 Build tool CC-RL Plug-in
+ *Version
+  V8.14.00.01 [10 Apr 2025]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolCCRL.dll
+RX Build tool CC-RX Plug-in
+ *Version
+  V8.14.00.01 [10 Apr 2025]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  BuildToolCCRX.dll
+RH850 Build tool GHS CCRH850 Plug-in
+ *Version
+  V1.11.00.01 [18 Apr 2025]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolGHSCCRH850.dll
+
+--- Debug Tool Plug-in Information ---
+Debugger Collection Plug-in
+ *Version
+  V8.14.00.02 [08 May 2025]
+ *Assembly Version
+  2.12.10.1
+ *DLL File Name
+  DebugToolCollection.dll
+
+--- Other Plug-in Information ---
+Code Generator Plug-in for RH850
+ *Version
+  V1.02.02.05 [25 May 2018]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  CodeGeneratorRH850.dll
+Code Generator Plug-in
+ *Version
+  V4.08.06.01 [28 Oct 2022]
+ *Assembly Version
+  3.0.0.0
+ *DLL File Name
+  CodePart.dll
+Code Generator/PinView Plug-in
+ *Version
+  V2.10.07.02 [08 Nov 2021]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  CodePart2.dll
+Debug Console Plug-in
+ *Version
+  V8.09.00.03 [24 Nov 2022]
+ *Assembly Version
+  8.9.0.0
+ *DLL File Name
+  DebugConsole.dll
+Quick and Effective tool solution - QE
+ *Version
+  V9.14.00.02 [08 Apr 2025]
+ *Assembly Version
+  1.15.10.16
+ *DLL File Name
+  InCarTools.dll
+Pin Configurator Plug-in
+ *Version
+  V1.54.01.01 [31 Jul 2014]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PinConfig.dll
+Program Analyzer Plug-in
+ *Version
+  V4.13.00.03 [24 May 2023]
+ *Assembly Version
+  3.12.11.9
+ *DLL File Name
+  ProgramAnalyzer.dll
+IronPython Console Plug-in
+ *Version
+  V1.49.00.02 [08 Nov 2024]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PythonConsole.dll
+Editor plug-in DLL
+ *Version
+  V1.21.00.01 [09 Apr 2025]
+ *Assembly Version
+  1.1.0.0
+ *DLL File Name
+  SEditor.dll
+Smart Configurator for RH850 Communication Plug-in
+ *Version
+  V1.02.11.01 [08 May 2025]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  SmcCodePartRH850.dll
+Smart Configurator for RL78 Communication Plug-in
+ *Version
+  V1.00.11.01 [25 Nov 2024]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  SmcCodePartRL78.dll
+Stack Usage Tracer
+ *Version
+  V1.05.00.02 [30 Jul 2014]
+ *Assembly Version
+  1.30.11.15
+ *DLL File Name
+  Stk.dll
+Update Manager Plug-in
+ *Version
+  V2.05.00.04 [30 May 2025]
+ *Assembly Version
+  1.25.4.17
+ *DLL File Name
+  Update.dll
+
+Debug Tool Common Interface
+ *Version
+  V8.14.00.02 [08 May 2025]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  CommonDebuggerInterface.dll
+Device Information Common Interface
+ *Version
+  V9.14.00.02 [08 Apr 2025]
+ *Assembly Version
+  3.0.0.0
+ *DLL File Name
+  DeviceInformation.dll
+
+--- Main Project Information ---
+D:\SourceCode\_Avery_Renesas\CS+\RL78_G16_ADC_PWM_INTP_UART_1M\RL78_G16_ADC_PWM_INTP_UART_1M.mtpj
+Microcontroller Information
+ *R5F1216AxSP
+  *File Name: Version
+   RL78_Productlist.xml: V8.140100
+   R5F1216AxSP_common.xml: V1.30.00.XX.XX
+   DR5F1216A.DVF: V1.30
+   -: -
+   -: -
+  
+
+Build Tool Information
+ *CC-RL
+   * Version of plug-in(*.dll)
+     V8.14.00.02 [10 Apr 2025]
+   * The Version of the Compiler Package
+     V1.15.01
+  
+ * The version of SMS Assembler
+   V1.00.00.01 [29 May 2020]
+ 
+
+Debug Tool Information
+ *RL78 E2 Lite
+  Debugger Library V8.14.00.02 [08 May 2025]
+  RL78 E2 Lite Executor V4.14d [12 Nov 2024]
+  E2 Lite 4100 A F/W V07.06
+  
+
+Other Tool Information
+ *None
+
+ *None
+
+ *None
+
+ *None
+
+ *Program Analyzer
+  *Version
+   V4.13.00.03 [24 May 2023]
+
+ *None
+
+ *Smart Configurator
+ *None
+
+
