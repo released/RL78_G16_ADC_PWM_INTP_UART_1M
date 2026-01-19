@@ -79,7 +79,7 @@ typedef struct
 
 /*_____ M A C R O S ________________________________________________________*/
 
-#define ENABLE_LOG_PULSE_INPUT
+// #define ENABLE_LOG_PULSE_INPUT
 
 /*_____ F U N C T I O N S __________________________________________________*/
 
